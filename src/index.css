@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  --bg-corridor: #060E24;
   --bg-navy-deep: #0A1633;
   --bg-navy-mid: #172E64;
   --bg-navy-elevated: #1E3A7A;
@@ -23,11 +24,21 @@
   --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', monospace;
 }
 
+html,
+body {
+  background-color: var(--bg-corridor);
+  color: var(--text-on-dark);
+}
+
 html {
   scroll-behavior: smooth;
   font-family: var(--font-sans);
-  background-color: var(--bg-navy-deep);
-  color: var(--text-on-dark);
+  overflow-x: clip;
+}
+
+body {
+  min-height: 100svh;
+  overflow-x: clip;
 }
 
 @media (prefers-reduced-motion: reduce) {
