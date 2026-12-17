@@ -21,10 +21,10 @@ const POSITION_KEYFRAMES: readonly [number, number, number][] = [
   [0.3, -1.5, 4.3], // 0.20
 
   // Act 1 (0.20..0.42): Low flyby past FreightTruck at [0, -4, -18] (left -> right)
-  [-2.3, -2.3, -1.2], // 0.25
-  [-4.2, -3.0, -7.0], // 0.30
-  [-2.6, -3.2, -12.8], // 0.35
-  [1.8, -2.8, -16.8], // 0.40
+  [-1.2, -2.0, -0.3], // 0.25
+  [-1.8, -2.3, -4.8], // 0.30
+  [-0.5, -2.5, -10.0], // 0.35
+  [2.5, -2.4, -15.9], // 0.40
 
   // Act 2 (0.42..0.64): ~150 deg orbit around IsoContainer at [0, -2, -38]
   [4.4, -2.0, -22.2], // 0.45
@@ -55,11 +55,11 @@ const LOOKAT_DESKTOP_KEYFRAMES: readonly [number, number, number][] = [
   [-0.6, -0.6, -1.8], // 0.15
   [-0.1, -1.6, -7.5], // 0.20
 
-  // Act 1: card on right -> truck sits left
-  [0.8, -3.4, -15.5], // 0.25
-  [1.3, -3.8, -18.0], // 0.30
-  [1.3, -3.8, -18.2], // 0.35
-  [0.6, -3.2, -23.5], // 0.40
+  // Act 1: card on right -> truck + cab + headlight beams sit cleanly in left half
+  [2.3, -3.3, -16.0], // 0.25
+  [3.1, -3.5, -18.0], // 0.30
+  [3.0, -3.5, -18.0], // 0.35
+  [1.8, -3.2, -23.0], // 0.40
 
   // Act 2: card on left -> container sits right
   [-0.6, -2.4, -33.0], // 0.45
